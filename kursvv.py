@@ -11,6 +11,25 @@ import json
 with open("test_victorine.json", "r", encoding="utf-8") as file:
     data = json.load(file)
 questions = data["quiz"]["questions"]
-first_question = questions[0]
-answers = first_question["answers"][0]
-print(first_question["question"]+"\n"+answers)
+score = 0
+for question in questions:
+    answers = question["answers"]
+    print(question["question"])
+    for index, answer in enumerate(answers,1):
+        print(str(index) + ". " + answer)
+    otvet = "арбуз"
+    while True:
+        otvet = input("Введите вариант ответа: ")
+        if otvet.isdigit():
+            otvet = int(otvet)
+            if otvet > len(answers):
+                print("Ошибка! Неверная цифра ответа.")
+            else:
+                break
+        else:
+            print("Ошибка! Введите цифру. ")
+    if otvet == question["correct"]:
+        score+=question["points"]
+print("Ваш результат: " , str(score))
+
+        
