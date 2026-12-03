@@ -1,0 +1,127 @@
+{
+  "quiz": {
+    "title": "Викторина по Raspberry Pi",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Что такое Raspberry Pi?",
+        "answers": [
+           "Одноплатный компьютер" ,
+           "Микроволновая печь" ,
+           "Смартфон" ,
+           "Принтер" 
+        ],
+        "points": 10,
+        "correct": 1
+      },
+      {
+        "id": 2,
+        "question": "На каком языке программирования чаще всего обучают детей на Raspberry Pi?",
+        "answers": [
+           "Java",
+           "Python",
+           "C#",
+           "Swift"
+        ],
+        "points": 10,
+        "correct": 2
+      },
+      {
+        "id": 3,
+        "question": "Какая операционная система является официальной для Raspberry Pi?",
+        "answers": [
+          "Windows 11",
+          "macOS",
+          "Raspberry Pi OS",
+          "Ubuntu Server"
+        ],
+        "points": 10,
+        "correct": 3
+      },
+      {
+        "id": 4,
+        "question": "Какой разъём используется для питания большинства современных моделей Raspberry Pi?",
+        "answers": [
+          "USB Type-C",
+          "Micro-USB",
+          "Lightning",
+          "DC 12V"
+        ],
+        "points": 10,
+        "correct": 1
+      },
+      {
+        "id": 5,
+        "question": "Что такое GPIO на Raspberry Pi?",
+        "answers": [
+          "Графический процессор",
+          "Порты ввода-вывода общего назначения",
+          "Оперативная память",
+          "Сетевой интерфейс"
+        ],
+        "points": 10,
+        "correct": 2
+      },
+      {
+        "id": 6,
+        "question": "Какой язык используется для написания скриптов в Raspberry Pi OS?",
+        "answers": [
+          "Bash",
+          "HTML",
+          "CSS",
+          "SQL"
+        ],
+        "points": 10,
+        "correct": 1
+      },
+      {
+        "id": 7,
+        "question": "Какой минимальный объём microSD-карты рекомендуется для установки Raspberry Pi OS?",
+        "answers": [
+          "1 ГБ",
+          "4 ГБ",
+          "8 ГБ",
+          "64 ГБ"
+        ],
+        "points": 10,
+        "correct": 3
+      },
+      {
+        "id": 8,
+        "question": "Какой разъём на Raspberry Pi используется для подключения камеры?",
+        "answers": [
+          "HDMI",
+          "CSI",
+          "USB",
+          "Ethernet"
+        ],
+        "points": 10,
+        "correct": 2
+      },
+      {
+        "id": 9,
+        "question": "Какой модели Raspberry Pi не существует?",
+        "answers": [
+          "Raspberry Pi 4 Model B",
+          "Raspberry Pi Zero",
+          "Raspberry Pi 5",
+          "Raspberry Pi 9 Pro Max"
+        ],
+        "points": 10,
+        "correct": 4
+      },
+      {
+        "id": 10,
+        "question": "Для чего чаще всего используют Raspberry Pi?",
+        "answers": [
+          "Для обучения программированию и DIY-проектов",
+          "Для майнинга биткоинов",
+          "Как замену серверу ЦОД",
+          "Для игр AAA-класса"
+        ],
+        "points": 10,
+        "correct": 1
+      }
+    ]
+  }
+}
