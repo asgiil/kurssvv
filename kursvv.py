@@ -14,20 +14,15 @@
 import os 
 import json
 from datetime import date
-import colorsys
-import time
 
 today = date.today()
 name = input("Введите свое имя: ")
 viktorines = [entry.name.removesuffix('.json') for entry in os.scandir('./viktorines') if entry.is_file()]
-for vs in viktorines:
-    print(vs)
-while True:
-    vi = input("Введите название викторины: ")
-    if vi not in viktorines:
-        print("Неправильное название викторины")
-    else:
-        break
+for i,vs in enumerate(viktorines,1):
+    print(str(i) + ".",vs)
+
+vi =int( input("Введите номер викторины: "))
+vi = viktorines[vi - 1]
 with open( './viktorines/' + vi + ".json", "r", encoding="utf-8") as file:
     data = json.load(file)
 questions = data["quiz"]["questions"]
@@ -72,19 +67,54 @@ kotik =''' ╱|、
 |、˜〵          
 じしˍ,)ノ Ты умничка,молодец!!!♡'''
 if score >= 60:
-    offset = 0.0
-    try:
-        while True:
-            print("Ваш результат:" , str(score))
-            out = ""
-            for i, char in enumerate(kotik):
-                hue = (offset + i * 0.04) % 1.0
-                r, g, b = [int(c * 255) for c in colorsys.hsv_to_rgb(hue, 1.0, 1.0)]
-                out += f"\033[38;2;{r};{g};{b}m{char}"
+    print(kotik)
 
-            print(f"\r{out}\033[0m", end="", flush=True)
-            offset += 0.02
-            time.sleep(0.03)
-            os.system('cls' if os.name == 'nt' else 'clear')
-    except KeyboardInterrupt:
-        print("\033[0m") 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
